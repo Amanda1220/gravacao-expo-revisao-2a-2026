@@ -967,43 +967,45 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: "#F4EFE6",
   },
-  
+
   topBar: {
     backgroundColor: "#E5D8C5",
-    paddingHorizontal: 20,
-    paddingTop: 48,
-    paddingBottom: 16,
+    paddingHorizontal: 18,
+    paddingTop: 45,
+    paddingBottom: 15,
   },
 
   logo: {
-    fontSize: 24,
+    fontSize: 25,
     fontWeight: "bold",
     color: "#788B70",
   },
 
   topSubtitle: {
     color: "#806B58",
-    fontSize: 9,
+    fontSize: 10,
     letterSpacing: 2,
     marginTop: 4,
   },
 
   navigation: {
-    maxHeight: 58,
+    maxHeight: 60,
     backgroundColor: "#E5D8C5",
   },
 
   navigationContent: {
     paddingHorizontal: 12,
     alignItems: "center",
-    gap: 8,
+    gap: 9,
   },
 
   navButton: {
-    paddingHorizontal: 15,
-    paddingVertical: 10,
-    borderRadius: 20,
+    paddingHorizontal: 16,
+    paddingVertical: 12,
+    borderRadius: 22,
     backgroundColor: "#F4EFE6",
+    minHeight: 44,
+    justifyContent: "center",
   },
 
   navActive: {
@@ -1012,7 +1014,7 @@ const styles = StyleSheet.create({
 
   navText: {
     color: "#806B58",
-    fontSize: 12,
+    fontSize: 13,
     fontWeight: "600",
   },
 
@@ -1025,52 +1027,55 @@ const styles = StyleSheet.create({
   },
 
   container: {
-    padding: 20,
-    paddingBottom: 45,
+    paddingHorizontal: 15,
+    paddingTop: 18,
+    paddingBottom: 35,
   },
 
   hero: {
     backgroundColor: "#E5D8C5",
-    padding: 20,
+    padding: 18,
     borderRadius: 18,
-    marginBottom: 30,
+    marginBottom: 25,
   },
 
   eyebrow: {
     color: "#788B70",
     fontSize: 10,
     fontWeight: "bold",
-    letterSpacing: 2,
+    letterSpacing: 1.5,
   },
 
   heroTitle: {
     color: "#443C34",
-    fontSize: 29,
+    fontSize: 26,
     fontWeight: "bold",
-    marginTop: 14,
-    lineHeight: 36,
+    marginTop: 12,
+    lineHeight: 33,
   },
 
   heroDescription: {
     color: "#806B58",
     fontSize: 14,
     lineHeight: 22,
-    marginTop: 12,
+    marginTop: 10,
   },
 
   heroImage: {
     width: "100%",
-    height: 190,
+    height: 210,
     borderRadius: 13,
-    marginTop: 20,
+    marginTop: 18,
   },
 
   mainButton: {
     backgroundColor: "#788B70",
-    padding: 15,
-    borderRadius: 10,
+    padding: 16,
+    borderRadius: 11,
     alignItems: "center",
-    marginTop: 16,
+    justifyContent: "center",
+    marginTop: 15,
+    minHeight: 48,
   },
 
   buttonText: {
@@ -1083,61 +1088,59 @@ const styles = StyleSheet.create({
     color: "#443C34",
     fontSize: 20,
     fontWeight: "bold",
-    marginBottom: 7,
+    marginBottom: 8,
   },
 
   sectionDescription: {
     color: "#806B58",
-    fontSize: 13,
+    fontSize: 14,
     lineHeight: 21,
     marginBottom: 18,
   },
 
   menuGrid: {
-    flexDirection: "row",
-    flexWrap: "wrap",
-    justifyContent: "space-between",
-    gap: 12,
+    flexDirection: "column",
+    gap: 13,
   },
 
   menuCard: {
-    width: "48%",
+    width: "100%",
     backgroundColor: "#E5D8C5",
-    padding: 15,
+    padding: 18,
     borderRadius: 14,
-    minHeight: 175,
+    minHeight: 145,
   },
 
   menuIcon: {
-    fontSize: 27,
-    marginBottom: 12,
+    fontSize: 28,
+    marginBottom: 10,
   },
 
   menuTitle: {
     color: "#443C34",
-    fontSize: 15,
+    fontSize: 16,
     fontWeight: "bold",
   },
 
   menuDescription: {
     color: "#806B58",
-    fontSize: 11,
-    lineHeight: 17,
+    fontSize: 13,
+    lineHeight: 19,
     marginTop: 7,
   },
 
   menuLink: {
     color: "#788B70",
     fontWeight: "bold",
-    fontSize: 12,
+    fontSize: 13,
     marginTop: 12,
   },
 
   highlightCard: {
     backgroundColor: "#C5AE91",
-    padding: 20,
+    padding: 18,
     borderRadius: 14,
-    marginTop: 25,
+    marginTop: 22,
   },
 
   highlightTitle: {
@@ -1156,12 +1159,12 @@ const styles = StyleSheet.create({
   highlightLink: {
     color: "#52674C",
     fontWeight: "bold",
-    marginTop: 15,
+    marginTop: 14,
   },
 
   pageTitle: {
     color: "#443C34",
-    fontSize: 26,
+    fontSize: 25,
     fontWeight: "bold",
     marginBottom: 10,
   },
@@ -1170,36 +1173,36 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     flexWrap: "wrap",
     justifyContent: "space-between",
-    gap: 12,
-    marginTop: 20,
+    gap: 10,
+    marginTop: 18,
   },
 
   galleryCard: {
     width: "48%",
     backgroundColor: "#E5D8C5",
-    padding: 8,
+    padding: 7,
     borderRadius: 12,
-    marginBottom: 4,
+    marginBottom: 5,
   },
 
   galleryImage: {
     width: "100%",
-    height: 145,
+    height: 135,
     borderRadius: 9,
   },
 
   galleryCaption: {
     color: "#51483D",
-    fontSize: 10,
-    marginTop: 9,
+    fontSize: 11,
+    marginTop: 8,
     marginBottom: 4,
   },
 
   searchCard: {
     backgroundColor: "#E5D8C5",
-    padding: 18,
+    padding: 16,
     borderRadius: 15,
-    marginBottom: 25,
+    marginBottom: 22,
   },
 
   label: {
@@ -1207,7 +1210,7 @@ const styles = StyleSheet.create({
     fontSize: 11,
     fontWeight: "bold",
     letterSpacing: 1,
-    marginBottom: 12,
+    marginBottom: 10,
   },
 
   input: {
@@ -1215,29 +1218,32 @@ const styles = StyleSheet.create({
     color: "#443C34",
     borderWidth: 1,
     borderColor: "#C5AE91",
-    borderRadius: 9,
-    padding: 14,
-    fontSize: 14,
+    borderRadius: 10,
+    padding: 15,
+    fontSize: 15,
+    minHeight: 48,
   },
 
   clearText: {
     color: "#806B58",
     textAlign: "center",
     marginTop: 14,
-    fontSize: 12,
+    fontSize: 13,
+    padding: 5,
   },
 
   breedItem: {
     backgroundColor: "#E5D8C5",
-    padding: 15,
-    borderRadius: 10,
+    padding: 16,
+    borderRadius: 11,
     flexDirection: "row",
     alignItems: "center",
-    marginBottom: 9,
+    marginBottom: 10,
+    minHeight: 55,
   },
 
   breedIcon: {
-    fontSize: 21,
+    fontSize: 22,
     marginRight: 12,
   },
 
@@ -1254,16 +1260,16 @@ const styles = StyleSheet.create({
 
   resultCard: {
     backgroundColor: "#E5D8C5",
-    padding: 18,
+    padding: 15,
     borderRadius: 15,
-    marginTop: 25,
+    marginTop: 22,
   },
 
   resultImage: {
     width: "100%",
-    height: 230,
+    height: 220,
     borderRadius: 12,
-    marginVertical: 15,
+    marginVertical: 14,
   },
 
   noImage: {
@@ -1273,10 +1279,12 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     marginVertical: 15,
+    padding: 12,
   },
 
   noImageText: {
     color: "#443C34",
+    textAlign: "center",
   },
 
   resultName: {
@@ -1299,13 +1307,13 @@ const styles = StyleSheet.create({
   },
 
   stats: {
-    flexDirection: "row",
-    gap: 12,
-    marginVertical: 20,
+    flexDirection: "column",
+    gap: 10,
+    marginVertical: 18,
   },
 
   statBox: {
-    flex: 1,
+    width: "100%",
     backgroundColor: "#F4EFE6",
     padding: 15,
     borderRadius: 10,
@@ -1313,27 +1321,28 @@ const styles = StyleSheet.create({
 
   statLabel: {
     color: "#806B58",
-    fontSize: 12,
+    fontSize: 13,
   },
 
   statValue: {
     color: "#788B70",
-    fontSize: 26,
+    fontSize: 25,
     fontWeight: "bold",
-    marginVertical: 6,
+    marginVertical: 5,
   },
 
   cardSubtitle: {
     color: "#788B70",
     fontWeight: "bold",
     fontSize: 16,
-    marginTop: 22,
-    marginBottom: 12,
+    marginTop: 20,
+    marginBottom: 10,
   },
 
   detailRow: {
     flexDirection: "row",
     justifyContent: "space-between",
+    alignItems: "center",
     paddingVertical: 12,
     borderBottomWidth: 1,
     borderBottomColor: "#C5AE91",
@@ -1341,13 +1350,13 @@ const styles = StyleSheet.create({
 
   detailLabel: {
     color: "#806B58",
-    fontSize: 13,
+    fontSize: 12,
     flex: 1,
   },
 
   detailValue: {
     color: "#443C34",
-    fontSize: 13,
+    fontSize: 12,
     flex: 1,
     textAlign: "right",
   },
@@ -1362,14 +1371,14 @@ const styles = StyleSheet.create({
   infoCard: {
     flexDirection: "row",
     backgroundColor: "#E5D8C5",
-    padding: 17,
+    padding: 15,
     borderRadius: 13,
     marginBottom: 12,
-    gap: 13,
+    gap: 12,
   },
 
   infoIcon: {
-    fontSize: 27,
+    fontSize: 26,
   },
 
   infoTitle: {
@@ -1380,16 +1389,16 @@ const styles = StyleSheet.create({
 
   infoDescription: {
     color: "#806B58",
-    fontSize: 12,
-    lineHeight: 19,
+    fontSize: 13,
+    lineHeight: 20,
     marginTop: 6,
   },
 
   warningCard: {
     backgroundColor: "#C5AE91",
-    padding: 17,
+    padding: 16,
     borderRadius: 12,
-    marginTop: 15,
+    marginTop: 14,
   },
 
   warningTitle: {
@@ -1400,8 +1409,8 @@ const styles = StyleSheet.create({
 
   warningText: {
     color: "#443C34",
-    fontSize: 12,
-    lineHeight: 19,
+    fontSize: 13,
+    lineHeight: 20,
     marginTop: 7,
   },
 
@@ -1409,43 +1418,44 @@ const styles = StyleSheet.create({
     alignItems: "center",
     borderTopWidth: 1,
     borderTopColor: "#C5AE91",
-    marginTop: 35,
-    paddingTop: 22,
+    marginTop: 30,
+    paddingTop: 20,
+    paddingHorizontal: 10,
   },
 
   footerLogo: {
     color: "#788B70",
     fontWeight: "bold",
-    fontSize: 19,
+    fontSize: 20,
   },
 
   footerText: {
     color: "#806B58",
-    fontSize: 11,
+    fontSize: 12,
     textAlign: "center",
     marginTop: 7,
   },
 
   footerNotice: {
     color: "#9B8D7C",
-    fontSize: 10,
+    fontSize: 11,
     textAlign: "center",
     marginTop: 12,
-    lineHeight: 16,
+    lineHeight: 17,
   },
 
   apiCard: {
     backgroundColor: "#E5D8C5",
-    padding: 18,
+    padding: 16,
     borderRadius: 15,
-    marginBottom: 18,
+    marginBottom: 15,
   },
 
   apiIcon: {
     color: "#788B70",
     fontSize: 27,
     fontWeight: "bold",
-    marginBottom: 12,
+    marginBottom: 10,
   },
 
   apiTitle: {
@@ -1457,9 +1467,9 @@ const styles = StyleSheet.create({
 
   apiDescription: {
     color: "#806B58",
-    fontSize: 12,
-    lineHeight: 19,
-    marginBottom: 15,
+    fontSize: 13,
+    lineHeight: 20,
+    marginBottom: 14,
   },
 
   apiLabel: {
@@ -1473,49 +1483,53 @@ const styles = StyleSheet.create({
   apiEndpoint: {
     color: "#51483D",
     fontSize: 11,
-    lineHeight: 17,
+    lineHeight: 18,
+    flexShrink: 1,
   },
 
   apiButton: {
     backgroundColor: "#788B70",
-    padding: 13,
-    borderRadius: 9,
+    padding: 15,
+    borderRadius: 10,
     alignItems: "center",
-    marginTop: 15,
+    justifyContent: "center",
+    marginTop: 14,
+    minHeight: 48,
   },
 
   apiButtonText: {
     color: "#FFFFFF",
-    fontSize: 12,
+    fontSize: 13,
     fontWeight: "bold",
   },
 
   codeContainer: {
     backgroundColor: "#443C34",
-    padding: 15,
+    padding: 12,
     borderRadius: 10,
-    marginTop: 15,
+    marginTop: 13,
   },
 
   codeTitle: {
     color: "#A8B89A",
     fontSize: 12,
     fontWeight: "bold",
-    marginBottom: 12,
+    marginBottom: 10,
   },
 
   codeText: {
     color: "#F4EFE6",
-    fontSize: 11,
-    lineHeight: 19,
+    fontSize: 10,
+    lineHeight: 18,
     fontFamily: "monospace",
+    flexShrink: 1,
   },
 
   apiFooter: {
     backgroundColor: "#C5AE91",
-    padding: 18,
+    padding: 16,
     borderRadius: 13,
-    marginTop: 10,
+    marginTop: 8,
   },
 
   apiFooterTitle: {
@@ -1526,9 +1540,8 @@ const styles = StyleSheet.create({
 
   apiFooterText: {
     color: "#51483D",
-    fontSize: 12,
-    lineHeight: 19,
+    fontSize: 13,
+    lineHeight: 20,
     marginTop: 8,
   },
-
 });
